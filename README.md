@@ -143,7 +143,7 @@ pip install -r requirements.txt
 Run the dashboard
 
 ```bash
-streamlit run app/streamlit_app.py
+streamlit run app.py
 ```
 
 ---
